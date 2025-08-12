@@ -1,0 +1,501 @@
+lead_id,name,email,company,job_title,country,industry,company_size,source,visits_pricing_page,downloaded_whitepaper,attended_webinar,email_opens,unsubscribed,trial_started,product_logins_14d,lifecycle_stage,converted_to_customer,plan_tier,mrr
+1,Lead 1,lead1@example.com,Company_052,Analyst,UK,SaaS,100,Events,2,0,0,3,0,1,4,Lead,False,,0.0
+2,Lead 2,lead2@example.com,Company_093,Analyst,DE,Healthcare,100,Events,0,0,0,2,0,0,4,Lead,False,,0.0
+3,Lead 3,lead3@example.com,Company_015,Analyst,UK,SaaS,100,Paid Social,2,1,0,2,0,1,2,Lead,False,,0.0
+4,Lead 4,lead4@example.com,Company_072,Analyst,UK,SaaS,500,Paid Search,0,0,0,1,0,0,4,Lead,False,,0.0
+5,Lead 5,lead5@example.com,Company_061,Analyst,AE,Fintech,100,Referral,2,1,0,3,0,0,0,Lead,False,,0.0
+6,Lead 6,lead6@example.com,Company_021,Analyst,US,SaaS,1000,Paid Social,1,0,0,1,0,0,7,Lead,False,,0.0
+7,Lead 7,lead7@example.com,Company_083,Founder,DE,Healthcare,500,Outbound,1,0,1,1,0,1,14,MQL,True,Starter,49.0
+8,Lead 8,lead8@example.com,Company_087,Analyst,AE,Healthcare,25,Paid Social,1,1,0,1,0,0,2,Lead,False,,0.0
+9,Lead 9,lead9@example.com,Company_075,Analyst,IN,E-commerce,1000,Organic,1,1,0,1,0,0,6,Lead,False,,0.0
+10,Lead 10,lead10@example.com,Company_075,Director,US,SaaS,25,Events,0,0,0,4,0,1,8,Lead,True,Pro,199.0
+11,Lead 11,lead11@example.com,Company_088,Director,US,SaaS,250,Paid Search,1,0,0,0,0,0,10,Lead,False,,0.0
+12,Lead 12,lead12@example.com,Company_024,Analyst,IN,E-commerce,50,Events,1,1,1,1,0,0,3,Lead,False,,0.0
+13,Lead 13,lead13@example.com,Company_003,Manager,UK,Edtech,500,Organic,1,0,0,1,0,1,0,Lead,False,,0.0
+14,Lead 14,lead14@example.com,Company_022,Manager,AE,E-commerce,500,Organic,0,0,0,1,0,1,6,Lead,False,,0.0
+15,Lead 15,lead15@example.com,Company_053,Analyst,CA,SaaS,250,Referral,0,0,0,1,0,0,5,Lead,False,,0.0
+16,Lead 16,lead16@example.com,Company_002,VP,DE,E-commerce,250,Organic,1,0,0,1,0,1,3,Lead,False,,0.0
+17,Lead 17,lead17@example.com,Company_088,VP,CA,E-commerce,50,Referral,1,0,0,0,0,1,4,Lead,False,,0.0
+18,Lead 18,lead18@example.com,Company_030,Analyst,IN,Fintech,10,Paid Search,1,0,1,3,0,0,5,Lead,False,,0.0
+19,Lead 19,lead19@example.com,Company_038,Analyst,US,SaaS,100,Paid Social,2,0,0,0,0,0,6,Lead,False,,0.0
+20,Lead 20,lead20@example.com,Company_002,VP,US,Fintech,25,Events,1,0,1,3,0,0,6,MQL,False,,0.0
+21,Lead 21,lead21@example.com,Company_064,Manager,DE,E-commerce,250,Paid Social,4,1,0,1,0,0,4,MQL,False,,0.0
+22,Lead 22,lead22@example.com,Company_060,Manager,US,Edtech,50,Paid Search,0,1,1,6,0,0,6,MQL,False,,0.0
+23,Lead 23,lead23@example.com,Company_021,Director,US,SaaS,1000,Organic,2,0,1,1,0,1,3,MQL,False,,0.0
+24,Lead 24,lead24@example.com,Company_033,Manager,DE,E-commerce,100,Organic,0,0,0,2,0,0,7,Lead,False,,0.0
+25,Lead 25,lead25@example.com,Company_076,VP,AE,Edtech,250,Paid Search,0,1,0,1,0,0,2,MQL,False,,0.0
+26,Lead 26,lead26@example.com,Company_058,VP,AE,SaaS,25,Events,0,0,0,1,0,0,5,Lead,False,,0.0
+27,Lead 27,lead27@example.com,Company_022,VP,DE,Edtech,500,Outbound,2,0,0,4,0,0,0,MQL,False,,0.0
+28,Lead 28,lead28@example.com,Company_089,Manager,IN,Fintech,500,Referral,1,1,0,1,0,0,3,MQL,False,,0.0
+29,Lead 29,lead29@example.com,Company_049,Director,US,SaaS,100,Referral,0,0,0,2,1,1,7,Lead,False,,0.0
+30,Lead 30,lead30@example.com,Company_091,Director,US,SaaS,100,Referral,3,1,0,3,0,1,0,MQL,False,,0.0
+31,Lead 31,lead31@example.com,Company_059,Manager,IN,Fintech,250,Events,3,1,1,0,0,0,3,SQL,False,,0.0
+32,Lead 32,lead32@example.com,Company_042,Analyst,AE,SaaS,25,Paid Search,1,0,0,1,0,0,0,Lead,False,,0.0
+33,Lead 33,lead33@example.com,Company_092,Director,UK,E-commerce,100,Outbound,0,0,0,1,0,0,0,Lead,False,,0.0
+34,Lead 34,lead34@example.com,Company_060,Director,UK,SaaS,50,Events,0,1,0,1,0,0,0,Lead,False,,0.0
+35,Lead 35,lead35@example.com,Company_080,Manager,UK,E-commerce,25,Paid Social,0,0,0,3,0,0,5,Lead,False,,0.0
+36,Lead 36,lead36@example.com,Company_015,Director,AE,SaaS,50,Organic,2,0,1,1,0,0,6,Lead,False,,0.0
+37,Lead 37,lead37@example.com,Company_062,Director,AE,Healthcare,10,Paid Search,0,1,1,2,0,1,4,MQL,False,,0.0
+38,Lead 38,lead38@example.com,Company_062,Analyst,IN,Edtech,10,Paid Social,6,1,0,3,0,1,3,MQL,False,,0.0
+39,Lead 39,lead39@example.com,Company_047,Analyst,US,Edtech,25,Referral,1,0,0,1,0,0,3,Lead,False,,0.0
+40,Lead 40,lead40@example.com,Company_062,Analyst,IN,Fintech,1000,Paid Social,0,1,1,2,0,0,7,MQL,False,,0.0
+41,Lead 41,lead41@example.com,Company_051,Manager,IN,SaaS,100,Paid Search,0,0,0,3,0,0,5,Lead,False,,0.0
+42,Lead 42,lead42@example.com,Company_055,Analyst,AE,Fintech,1000,Outbound,2,0,0,1,0,0,3,Lead,False,,0.0
+43,Lead 43,lead43@example.com,Company_064,Manager,UK,SaaS,100,Organic,0,0,0,2,0,1,10,Lead,True,Starter,49.0
+44,Lead 44,lead44@example.com,Company_003,Analyst,CA,SaaS,50,Paid Search,2,1,0,3,0,0,12,Lead,False,,0.0
+45,Lead 45,lead45@example.com,Company_051,Director,US,SaaS,100,Organic,1,0,1,2,0,0,0,Lead,False,,0.0
+46,Lead 46,lead46@example.com,Company_007,Manager,AE,E-commerce,100,Events,2,0,0,0,0,1,7,Lead,False,,0.0
+47,Lead 47,lead47@example.com,Company_021,Director,UK,Fintech,25,Outbound,2,1,0,3,0,0,17,Lead,False,,0.0
+48,Lead 48,lead48@example.com,Company_073,Analyst,CA,Fintech,100,Paid Search,0,1,0,2,0,0,6,Lead,False,,0.0
+49,Lead 49,lead49@example.com,Company_039,Analyst,CA,E-commerce,25,Referral,0,1,0,2,0,1,5,Lead,False,,0.0
+50,Lead 50,lead50@example.com,Company_018,Manager,AE,SaaS,100,Paid Search,0,0,0,0,0,0,4,Lead,False,,0.0
+51,Lead 51,lead51@example.com,Company_004,Director,DE,Edtech,250,Outbound,1,0,0,1,0,0,6,Lead,False,,0.0
+52,Lead 52,lead52@example.com,Company_089,Analyst,US,E-commerce,25,Referral,0,1,1,0,0,0,8,Lead,False,,0.0
+53,Lead 53,lead53@example.com,Company_060,VP,CA,E-commerce,10,Referral,2,0,0,1,0,0,0,Lead,False,,0.0
+54,Lead 54,lead54@example.com,Company_014,Analyst,AE,SaaS,250,Organic,2,1,0,1,0,0,4,Lead,False,,0.0
+55,Lead 55,lead55@example.com,Company_009,Manager,AE,Fintech,100,Outbound,0,0,1,2,0,1,0,Lead,False,,0.0
+56,Lead 56,lead56@example.com,Company_090,Founder,UK,Fintech,10,Events,2,0,0,3,0,0,4,Lead,False,,0.0
+57,Lead 57,lead57@example.com,Company_053,Manager,DE,SaaS,1000,Paid Search,1,0,1,3,0,0,1,MQL,False,,0.0
+58,Lead 58,lead58@example.com,Company_002,Manager,US,SaaS,10,Referral,0,0,0,2,0,0,6,Lead,False,,0.0
+59,Lead 59,lead59@example.com,Company_084,Manager,IN,Fintech,250,Paid Search,1,0,0,2,0,0,0,Lead,False,,0.0
+60,Lead 60,lead60@example.com,Company_092,Manager,UK,Fintech,1000,Referral,0,0,0,4,0,0,2,MQL,False,,0.0
+61,Lead 61,lead61@example.com,Company_060,Director,CA,SaaS,50,Organic,4,0,0,1,0,0,8,MQL,False,,0.0
+62,Lead 62,lead62@example.com,Company_071,Analyst,CA,Edtech,25,Events,1,0,0,3,0,0,2,Lead,False,,0.0
+63,Lead 63,lead63@example.com,Company_044,Analyst,UK,SaaS,25,Paid Social,5,1,0,3,0,0,0,MQL,False,,0.0
+64,Lead 64,lead64@example.com,Company_008,Manager,AE,E-commerce,50,Organic,1,1,0,4,0,0,6,Lead,False,,0.0
+65,Lead 65,lead65@example.com,Company_047,VP,CA,Edtech,25,Organic,0,1,0,2,0,0,2,Lead,False,,0.0
+66,Lead 66,lead66@example.com,Company_035,Manager,DE,E-commerce,250,Organic,2,0,1,4,0,0,4,MQL,False,,0.0
+67,Lead 67,lead67@example.com,Company_078,Analyst,US,E-commerce,10,Paid Social,6,0,0,3,0,0,2,Lead,False,,0.0
+68,Lead 68,lead68@example.com,Company_081,Director,DE,SaaS,100,Paid Search,0,0,1,2,0,0,12,Lead,False,,0.0
+69,Lead 69,lead69@example.com,Company_036,Director,CA,SaaS,1000,Paid Social,2,1,0,3,0,0,0,MQL,False,,0.0
+70,Lead 70,lead70@example.com,Company_050,Analyst,IN,Edtech,250,Paid Search,2,0,0,2,0,0,16,Lead,False,,0.0
+71,Lead 71,lead71@example.com,Company_004,Manager,US,E-commerce,100,Paid Search,2,0,1,2,0,0,3,Lead,False,,0.0
+72,Lead 72,lead72@example.com,Company_002,Manager,US,Healthcare,50,Events,0,0,0,4,0,0,5,Lead,False,,0.0
+73,Lead 73,lead73@example.com,Company_006,Manager,UK,SaaS,100,Organic,0,0,0,4,0,0,2,Lead,False,,0.0
+74,Lead 74,lead74@example.com,Company_054,Manager,UK,SaaS,100,Outbound,2,0,0,1,0,1,2,Lead,False,,0.0
+75,Lead 75,lead75@example.com,Company_004,Analyst,IN,SaaS,100,Referral,1,1,1,1,0,0,1,Lead,False,,0.0
+76,Lead 76,lead76@example.com,Company_054,Analyst,AE,Fintech,25,Events,1,0,0,0,0,1,7,Lead,False,,0.0
+77,Lead 77,lead77@example.com,Company_093,Analyst,US,SaaS,500,Paid Social,1,1,0,3,0,1,0,MQL,False,,0.0
+78,Lead 78,lead78@example.com,Company_063,Founder,IN,Healthcare,100,Referral,1,0,0,1,0,1,6,Lead,False,,0.0
+79,Lead 79,lead79@example.com,Company_018,Director,UK,E-commerce,25,Organic,2,0,1,6,0,0,0,MQL,False,,0.0
+80,Lead 80,lead80@example.com,Company_090,Manager,UK,Edtech,50,Organic,0,0,0,1,0,0,6,Lead,False,,0.0
+81,Lead 81,lead81@example.com,Company_044,Founder,US,SaaS,100,Organic,3,1,1,1,0,0,8,MQL,False,,0.0
+82,Lead 82,lead82@example.com,Company_034,Director,DE,Healthcare,250,Referral,1,0,0,3,0,0,0,MQL,False,,0.0
+83,Lead 83,lead83@example.com,Company_074,Manager,CA,Fintech,250,Organic,1,0,0,3,0,0,7,MQL,False,,0.0
+84,Lead 84,lead84@example.com,Company_062,Manager,UK,Fintech,250,Paid Social,3,1,0,0,0,0,5,MQL,False,,0.0
+85,Lead 85,lead85@example.com,Company_014,Analyst,AE,Healthcare,10,Outbound,1,0,0,2,0,0,11,Lead,False,,0.0
+86,Lead 86,lead86@example.com,Company_095,Analyst,AE,Fintech,100,Referral,1,0,0,1,0,0,1,Lead,False,,0.0
+87,Lead 87,lead87@example.com,Company_048,Manager,UK,E-commerce,100,Paid Social,1,0,0,3,0,1,16,Lead,True,Pro,199.0
+88,Lead 88,lead88@example.com,Company_015,Manager,DE,SaaS,10,Organic,0,0,0,1,0,1,0,Lead,False,,0.0
+89,Lead 89,lead89@example.com,Company_072,Analyst,DE,SaaS,50,Referral,1,1,0,3,0,0,3,Lead,False,,0.0
+90,Lead 90,lead90@example.com,Company_078,VP,IN,Edtech,250,Paid Social,1,0,0,5,0,0,0,MQL,False,,0.0
+91,Lead 91,lead91@example.com,Company_087,Director,AE,E-commerce,25,Organic,0,1,0,0,0,1,12,Lead,True,Enterprise,799.0
+92,Lead 92,lead92@example.com,Company_062,Analyst,IN,Fintech,100,Organic,0,0,0,1,0,1,3,Lead,False,,0.0
+93,Lead 93,lead93@example.com,Company_040,VP,AE,E-commerce,25,Outbound,0,0,0,2,0,0,4,Lead,False,,0.0
+94,Lead 94,lead94@example.com,Company_085,Founder,CA,SaaS,10,Events,1,0,0,1,0,0,6,Lead,False,,0.0
+95,Lead 95,lead95@example.com,Company_080,Founder,CA,SaaS,50,Referral,2,1,0,5,1,0,4,Lead,False,,0.0
+96,Lead 96,lead96@example.com,Company_082,Analyst,US,Fintech,1000,Referral,1,0,0,1,0,0,2,Lead,False,,0.0
+97,Lead 97,lead97@example.com,Company_053,Director,IN,E-commerce,250,Paid Social,1,0,0,3,0,0,0,MQL,False,,0.0
+98,Lead 98,lead98@example.com,Company_024,Manager,UK,SaaS,1000,Paid Social,2,0,0,2,0,0,5,Lead,False,,0.0
+99,Lead 99,lead99@example.com,Company_026,Director,IN,E-commerce,100,Paid Search,2,0,1,2,0,0,6,Lead,False,,0.0
+100,Lead 100,lead100@example.com,Company_089,Founder,UK,SaaS,25,Paid Search,1,0,1,0,0,1,7,Lead,False,,0.0
+101,Lead 101,lead101@example.com,Company_060,Director,DE,E-commerce,100,Paid Search,0,0,0,2,0,0,12,Lead,False,,0.0
+102,Lead 102,lead102@example.com,Company_041,Director,IN,SaaS,100,Referral,1,0,0,2,0,1,0,Lead,False,,0.0
+103,Lead 103,lead103@example.com,Company_029,VP,DE,Fintech,500,Paid Social,1,1,0,4,0,1,4,MQL,False,,0.0
+104,Lead 104,lead104@example.com,Company_015,Director,CA,SaaS,10,Referral,0,1,0,0,0,0,9,Lead,False,,0.0
+105,Lead 105,lead105@example.com,Company_045,Manager,CA,E-commerce,100,Paid Search,0,0,0,3,0,0,4,Lead,False,,0.0
+106,Lead 106,lead106@example.com,Company_065,Analyst,US,SaaS,25,Paid Social,0,0,1,3,1,0,0,Lead,False,,0.0
+107,Lead 107,lead107@example.com,Company_089,Manager,IN,SaaS,50,Paid Social,2,0,0,3,0,1,0,Lead,False,,0.0
+108,Lead 108,lead108@example.com,Company_071,VP,DE,SaaS,250,Paid Social,2,0,1,2,0,0,6,MQL,False,,0.0
+109,Lead 109,lead109@example.com,Company_009,Analyst,UK,E-commerce,100,Events,3,1,1,0,0,0,6,MQL,False,,0.0
+110,Lead 110,lead110@example.com,Company_088,Manager,CA,E-commerce,50,Organic,2,0,1,2,0,0,7,Lead,False,,0.0
+111,Lead 111,lead111@example.com,Company_001,Analyst,CA,SaaS,50,Paid Social,1,1,0,2,0,1,1,Lead,False,,0.0
+112,Lead 112,lead112@example.com,Company_008,Manager,UK,Fintech,100,Organic,0,1,1,1,0,0,6,MQL,False,,0.0
+113,Lead 113,lead113@example.com,Company_088,VP,DE,Healthcare,250,Paid Search,1,0,0,0,0,0,1,Lead,False,,0.0
+114,Lead 114,lead114@example.com,Company_063,VP,DE,Fintech,500,Paid Social,1,1,0,0,0,1,6,MQL,False,,0.0
+115,Lead 115,lead115@example.com,Company_011,Analyst,IN,SaaS,1000,Events,0,0,0,1,0,0,5,Lead,False,,0.0
+116,Lead 116,lead116@example.com,Company_081,VP,IN,E-commerce,250,Outbound,1,1,0,0,0,0,1,MQL,False,,0.0
+117,Lead 117,lead117@example.com,Company_008,Manager,AE,SaaS,50,Paid Social,1,0,0,2,0,1,11,Lead,True,Starter,49.0
+118,Lead 118,lead118@example.com,Company_035,Manager,AE,SaaS,250,Events,0,0,1,1,0,1,0,MQL,False,,0.0
+119,Lead 119,lead119@example.com,Company_035,Director,US,Edtech,100,Paid Social,0,1,0,3,0,1,4,Lead,False,,0.0
+120,Lead 120,lead120@example.com,Company_033,Manager,CA,SaaS,50,Paid Social,2,0,1,1,0,0,1,Lead,False,,0.0
+121,Lead 121,lead121@example.com,Company_005,Manager,IN,E-commerce,500,Organic,3,0,1,1,0,1,12,SQL,True,Enterprise,799.0
+122,Lead 122,lead122@example.com,Company_041,Director,DE,E-commerce,10,Paid Search,1,0,0,6,0,0,7,Lead,False,,0.0
+123,Lead 123,lead123@example.com,Company_028,Analyst,UK,Fintech,500,Paid Search,2,1,0,3,0,0,2,MQL,False,,0.0
+124,Lead 124,lead124@example.com,Company_007,Analyst,DE,E-commerce,100,Paid Social,2,0,0,1,0,0,3,Lead,False,,0.0
+125,Lead 125,lead125@example.com,Company_073,Manager,CA,SaaS,100,Organic,2,0,0,1,0,1,12,Lead,True,Starter,49.0
+126,Lead 126,lead126@example.com,Company_072,Analyst,AE,SaaS,250,Organic,2,0,0,4,1,1,1,Lead,False,,0.0
+127,Lead 127,lead127@example.com,Company_012,Manager,DE,E-commerce,500,Paid Search,2,0,1,3,0,0,0,MQL,False,,0.0
+128,Lead 128,lead128@example.com,Company_034,Manager,US,SaaS,100,Outbound,3,0,1,0,1,0,6,Lead,False,,0.0
+129,Lead 129,lead129@example.com,Company_033,Director,CA,SaaS,100,Paid Search,0,0,1,0,0,0,6,Lead,False,,0.0
+130,Lead 130,lead130@example.com,Company_048,Director,AE,SaaS,10,Paid Social,1,0,1,3,0,1,7,MQL,False,,0.0
+131,Lead 131,lead131@example.com,Company_023,Director,UK,SaaS,100,Organic,2,0,0,3,0,0,7,Lead,False,,0.0
+132,Lead 132,lead132@example.com,Company_062,Director,AE,SaaS,25,Paid Social,1,0,0,4,0,0,12,Lead,False,,0.0
+133,Lead 133,lead133@example.com,Company_088,Director,US,SaaS,250,Paid Search,2,0,1,2,0,1,0,MQL,False,,0.0
+134,Lead 134,lead134@example.com,Company_037,Analyst,CA,E-commerce,100,Organic,2,0,0,1,0,0,0,Lead,False,,0.0
+135,Lead 135,lead135@example.com,Company_099,Manager,UK,Fintech,250,Paid Social,4,0,0,4,0,0,7,MQL,False,,0.0
+136,Lead 136,lead136@example.com,Company_044,Manager,US,Healthcare,10,Organic,1,1,0,2,0,1,0,Lead,False,,0.0
+137,Lead 137,lead137@example.com,Company_086,Analyst,AE,SaaS,10,Organic,1,0,1,1,0,0,0,Lead,False,,0.0
+138,Lead 138,lead138@example.com,Company_091,Manager,US,SaaS,250,Organic,4,0,1,2,0,0,12,SQL,False,,0.0
+139,Lead 139,lead139@example.com,Company_035,Manager,CA,SaaS,10,Organic,2,0,1,2,0,1,0,Lead,False,,0.0
+140,Lead 140,lead140@example.com,Company_065,Director,IN,E-commerce,10,Organic,0,0,1,2,0,0,3,Lead,False,,0.0
+141,Lead 141,lead141@example.com,Company_099,Founder,US,Fintech,10,Paid Search,2,0,0,1,0,0,4,Lead,False,,0.0
+142,Lead 142,lead142@example.com,Company_047,Manager,US,SaaS,1000,Referral,0,0,0,0,0,0,10,Lead,False,,0.0
+143,Lead 143,lead143@example.com,Company_078,Analyst,AE,Edtech,250,Paid Social,1,1,0,3,0,1,0,MQL,False,,0.0
+144,Lead 144,lead144@example.com,Company_003,Analyst,AE,SaaS,50,Paid Social,2,0,0,4,0,0,6,Lead,False,,0.0
+145,Lead 145,lead145@example.com,Company_001,VP,UK,E-commerce,50,Paid Search,0,0,0,6,0,0,1,Lead,False,,0.0
+146,Lead 146,lead146@example.com,Company_005,VP,AE,Fintech,50,Outbound,4,0,0,4,0,0,7,MQL,False,,0.0
+147,Lead 147,lead147@example.com,Company_090,Analyst,DE,Healthcare,250,Paid Search,3,1,1,2,0,1,1,SQL,False,,0.0
+148,Lead 148,lead148@example.com,Company_014,Director,CA,Fintech,250,Organic,2,0,0,1,0,0,11,Lead,False,,0.0
+149,Lead 149,lead149@example.com,Company_027,Analyst,CA,Healthcare,25,Paid Social,0,1,0,4,0,0,1,Lead,False,,0.0
+150,Lead 150,lead150@example.com,Company_009,Analyst,IN,SaaS,25,Organic,1,1,1,2,0,0,0,Lead,False,,0.0
+151,Lead 151,lead151@example.com,Company_079,Analyst,IN,Healthcare,10,Paid Search,1,1,1,3,1,0,1,Lead,False,,0.0
+152,Lead 152,lead152@example.com,Company_015,Analyst,CA,SaaS,250,Paid Social,3,1,0,2,0,1,3,MQL,False,,0.0
+153,Lead 153,lead153@example.com,Company_090,Founder,IN,Healthcare,250,Referral,2,0,0,3,0,1,9,Lead,True,Starter,49.0
+154,Lead 154,lead154@example.com,Company_042,Director,UK,E-commerce,50,Paid Social,1,0,0,0,0,0,0,Lead,False,,0.0
+155,Lead 155,lead155@example.com,Company_077,Manager,AE,Healthcare,10,Events,1,0,0,2,0,1,0,Lead,False,,0.0
+156,Lead 156,lead156@example.com,Company_051,Director,CA,E-commerce,10,Outbound,1,0,0,2,0,0,8,Lead,False,,0.0
+157,Lead 157,lead157@example.com,Company_063,VP,IN,E-commerce,1000,Organic,1,1,1,2,0,1,0,MQL,False,,0.0
+158,Lead 158,lead158@example.com,Company_096,Founder,CA,E-commerce,50,Paid Search,1,0,0,3,1,0,4,Lead,False,,0.0
+159,Lead 159,lead159@example.com,Company_052,Analyst,DE,Fintech,250,Paid Search,1,0,1,2,0,0,4,MQL,False,,0.0
+160,Lead 160,lead160@example.com,Company_096,Manager,US,SaaS,100,Paid Search,0,0,1,2,0,0,5,Lead,False,,0.0
+161,Lead 161,lead161@example.com,Company_004,Analyst,AE,SaaS,50,Paid Search,1,0,0,3,0,0,2,Lead,False,,0.0
+162,Lead 162,lead162@example.com,Company_094,Analyst,CA,SaaS,25,Outbound,1,0,0,5,0,1,1,Lead,False,,0.0
+163,Lead 163,lead163@example.com,Company_023,Analyst,US,SaaS,25,Events,1,1,0,3,0,0,6,Lead,False,,0.0
+164,Lead 164,lead164@example.com,Company_015,Manager,IN,Healthcare,100,Paid Social,2,0,0,0,0,1,1,Lead,False,,0.0
+165,Lead 165,lead165@example.com,Company_043,Manager,US,SaaS,250,Paid Search,2,1,0,2,0,0,0,MQL,False,,0.0
+166,Lead 166,lead166@example.com,Company_029,Analyst,AE,Edtech,100,Referral,2,0,0,3,0,0,9,Lead,False,,0.0
+167,Lead 167,lead167@example.com,Company_036,Analyst,CA,SaaS,100,Outbound,0,0,1,2,0,0,6,Lead,False,,0.0
+168,Lead 168,lead168@example.com,Company_013,Manager,DE,SaaS,10,Referral,0,0,1,3,0,0,12,MQL,False,,0.0
+169,Lead 169,lead169@example.com,Company_032,Analyst,IN,Fintech,1000,Organic,2,1,0,2,0,0,8,Lead,False,,0.0
+170,Lead 170,lead170@example.com,Company_071,Manager,CA,Fintech,250,Paid Social,1,0,0,0,0,0,0,Lead,False,,0.0
+171,Lead 171,lead171@example.com,Company_059,Analyst,AE,E-commerce,50,Organic,1,1,0,2,0,0,5,Lead,False,,0.0
+172,Lead 172,lead172@example.com,Company_086,Analyst,IN,E-commerce,1000,Paid Search,1,0,0,1,0,0,0,Lead,False,,0.0
+173,Lead 173,lead173@example.com,Company_028,Manager,UK,Fintech,100,Organic,1,1,0,2,0,1,0,Lead,False,,0.0
+174,Lead 174,lead174@example.com,Company_066,Manager,US,SaaS,100,Paid Social,1,1,1,2,0,0,3,MQL,False,,0.0
+175,Lead 175,lead175@example.com,Company_042,Analyst,AE,Edtech,250,Events,0,0,0,4,0,0,8,Lead,False,,0.0
+176,Lead 176,lead176@example.com,Company_045,Analyst,UK,Edtech,250,Organic,0,0,0,0,0,1,6,Lead,False,,0.0
+177,Lead 177,lead177@example.com,Company_062,Analyst,CA,Fintech,250,Paid Search,1,1,0,2,0,1,0,Lead,False,,0.0
+178,Lead 178,lead178@example.com,Company_057,VP,DE,SaaS,25,Paid Social,0,1,0,0,0,1,3,Lead,False,,0.0
+179,Lead 179,lead179@example.com,Company_006,Manager,IN,Fintech,50,Paid Search,3,0,0,0,0,0,4,MQL,False,,0.0
+180,Lead 180,lead180@example.com,Company_028,Manager,US,SaaS,500,Organic,0,0,0,1,0,1,0,Lead,False,,0.0
+181,Lead 181,lead181@example.com,Company_028,VP,IN,SaaS,50,Paid Search,1,0,0,2,0,1,7,Lead,False,,0.0
+182,Lead 182,lead182@example.com,Company_044,Analyst,CA,SaaS,50,Referral,0,1,0,0,0,1,4,Lead,False,,0.0
+183,Lead 183,lead183@example.com,Company_084,VP,IN,E-commerce,100,Organic,2,0,0,1,0,0,0,Lead,False,,0.0
+184,Lead 184,lead184@example.com,Company_030,Manager,US,Healthcare,100,Organic,0,1,0,4,0,0,0,Lead,False,,0.0
+185,Lead 185,lead185@example.com,Company_062,Analyst,CA,Fintech,100,Paid Search,0,1,0,3,0,0,9,Lead,False,,0.0
+186,Lead 186,lead186@example.com,Company_075,Manager,IN,Fintech,1000,Outbound,1,0,1,4,1,0,3,Lead,False,,0.0
+187,Lead 187,lead187@example.com,Company_092,Director,DE,E-commerce,50,Events,2,0,0,2,0,0,9,Lead,False,,0.0
+188,Lead 188,lead188@example.com,Company_089,Manager,AE,SaaS,25,Events,1,1,0,2,0,1,11,Lead,True,Starter,49.0
+189,Lead 189,lead189@example.com,Company_062,Founder,CA,SaaS,25,Paid Search,3,1,0,2,0,1,9,MQL,True,Starter,49.0
+190,Lead 190,lead190@example.com,Company_097,Manager,AE,Edtech,500,Paid Social,0,1,0,1,0,0,2,MQL,False,,0.0
+191,Lead 191,lead191@example.com,Company_001,Director,CA,SaaS,100,Organic,3,0,0,1,0,1,0,MQL,False,,0.0
+192,Lead 192,lead192@example.com,Company_027,Manager,DE,Healthcare,50,Paid Social,2,0,0,1,0,0,6,Lead,False,,0.0
+193,Lead 193,lead193@example.com,Company_062,Director,AE,E-commerce,250,Outbound,1,1,0,1,0,0,13,MQL,False,,0.0
+194,Lead 194,lead194@example.com,Company_077,Manager,UK,E-commerce,500,Paid Social,1,1,0,3,0,0,4,MQL,False,,0.0
+195,Lead 195,lead195@example.com,Company_003,Analyst,US,Fintech,500,Referral,2,0,1,2,0,0,0,MQL,False,,0.0
+196,Lead 196,lead196@example.com,Company_070,Analyst,UK,E-commerce,500,Events,1,0,0,2,0,0,2,Lead,False,,0.0
+197,Lead 197,lead197@example.com,Company_072,Analyst,IN,Healthcare,50,Organic,2,0,1,2,0,1,4,Lead,False,,0.0
+198,Lead 198,lead198@example.com,Company_027,Analyst,DE,Edtech,250,Outbound,0,1,0,0,0,1,0,Lead,False,,0.0
+199,Lead 199,lead199@example.com,Company_009,Analyst,UK,E-commerce,100,Organic,1,1,0,1,0,0,0,Lead,False,,0.0
+200,Lead 200,lead200@example.com,Company_062,Director,CA,SaaS,500,Paid Social,2,0,0,4,0,0,4,MQL,False,,0.0
+201,Lead 201,lead201@example.com,Company_037,Manager,IN,E-commerce,250,Organic,0,0,0,2,0,1,1,Lead,False,,0.0
+202,Lead 202,lead202@example.com,Company_097,Director,IN,Edtech,250,Organic,2,1,0,4,0,0,12,MQL,False,,0.0
+203,Lead 203,lead203@example.com,Company_051,VP,UK,SaaS,250,Paid Search,2,0,1,4,0,0,5,MQL,False,,0.0
+204,Lead 204,lead204@example.com,Company_044,Manager,UK,E-commerce,25,Paid Search,0,1,0,2,0,0,6,Lead,False,,0.0
+205,Lead 205,lead205@example.com,Company_024,Director,DE,E-commerce,100,Paid Social,1,0,0,1,0,0,4,Lead,False,,0.0
+206,Lead 206,lead206@example.com,Company_079,Director,US,Fintech,1000,Paid Social,0,1,1,3,0,0,5,MQL,False,,0.0
+207,Lead 207,lead207@example.com,Company_059,Manager,UK,SaaS,1000,Organic,2,1,1,3,0,1,0,MQL,False,,0.0
+208,Lead 208,lead208@example.com,Company_032,Analyst,UK,Fintech,10,Organic,0,0,0,1,0,0,0,Lead,False,,0.0
+209,Lead 209,lead209@example.com,Company_096,Analyst,AE,Edtech,25,Paid Social,0,0,0,1,0,1,9,Lead,True,Starter,49.0
+210,Lead 210,lead210@example.com,Company_088,Analyst,CA,SaaS,25,Paid Search,0,0,0,4,0,0,5,Lead,False,,0.0
+211,Lead 211,lead211@example.com,Company_052,Analyst,AE,SaaS,250,Events,0,0,0,1,0,0,3,Lead,False,,0.0
+212,Lead 212,lead212@example.com,Company_062,Analyst,AE,Edtech,250,Events,0,1,1,4,0,0,6,MQL,False,,0.0
+213,Lead 213,lead213@example.com,Company_058,VP,IN,SaaS,25,Referral,2,0,0,0,0,0,7,Lead,False,,0.0
+214,Lead 214,lead214@example.com,Company_052,Director,US,Healthcare,100,Events,1,1,0,3,0,0,12,Lead,False,,0.0
+215,Lead 215,lead215@example.com,Company_012,Analyst,CA,E-commerce,500,Paid Search,5,0,0,3,0,0,5,MQL,False,,0.0
+216,Lead 216,lead216@example.com,Company_039,Analyst,DE,SaaS,250,Events,0,0,0,3,0,0,0,Lead,False,,0.0
+217,Lead 217,lead217@example.com,Company_002,Analyst,DE,Healthcare,100,Paid Search,3,0,0,2,1,0,4,Lead,False,,0.0
+218,Lead 218,lead218@example.com,Company_003,Manager,UK,E-commerce,100,Paid Search,0,1,0,1,0,0,7,Lead,False,,0.0
+219,Lead 219,lead219@example.com,Company_056,Manager,UK,E-commerce,100,Referral,2,0,0,0,1,1,8,Lead,True,Enterprise,799.0
+220,Lead 220,lead220@example.com,Company_081,Director,DE,SaaS,50,Paid Search,1,0,1,2,0,0,0,Lead,False,,0.0
+221,Lead 221,lead221@example.com,Company_059,Analyst,UK,E-commerce,100,Referral,2,0,0,2,0,0,6,Lead,False,,0.0
+222,Lead 222,lead222@example.com,Company_002,Director,US,SaaS,250,Referral,2,1,0,2,0,1,1,MQL,False,,0.0
+223,Lead 223,lead223@example.com,Company_002,Founder,AE,SaaS,500,Referral,0,1,0,3,0,1,2,MQL,False,,0.0
+224,Lead 224,lead224@example.com,Company_092,Analyst,UK,Edtech,100,Outbound,2,0,1,3,0,0,8,Lead,False,,0.0
+225,Lead 225,lead225@example.com,Company_054,Director,IN,SaaS,250,Paid Search,2,0,0,1,0,1,7,Lead,False,,0.0
+226,Lead 226,lead226@example.com,Company_087,Manager,UK,Fintech,25,Paid Search,1,1,1,2,0,0,2,MQL,False,,0.0
+227,Lead 227,lead227@example.com,Company_096,Manager,CA,SaaS,100,Paid Social,1,0,0,1,0,0,4,Lead,False,,0.0
+228,Lead 228,lead228@example.com,Company_097,Manager,US,Fintech,10,Paid Search,0,1,0,2,0,0,2,Lead,False,,0.0
+229,Lead 229,lead229@example.com,Company_001,Director,CA,SaaS,50,Paid Social,1,0,0,0,0,1,16,Lead,True,Starter,49.0
+230,Lead 230,lead230@example.com,Company_019,Manager,CA,Edtech,250,Events,2,1,0,1,0,0,6,MQL,False,,0.0
+231,Lead 231,lead231@example.com,Company_002,Director,IN,E-commerce,1000,Events,2,1,0,1,0,0,1,MQL,False,,0.0
+232,Lead 232,lead232@example.com,Company_053,VP,US,SaaS,10,Paid Search,0,0,0,2,0,0,10,Lead,False,,0.0
+233,Lead 233,lead233@example.com,Company_044,Manager,US,SaaS,100,Organic,0,1,0,1,0,0,10,Lead,False,,0.0
+234,Lead 234,lead234@example.com,Company_090,Founder,US,SaaS,250,Paid Search,0,0,0,1,1,0,12,Lead,False,,0.0
+235,Lead 235,lead235@example.com,Company_032,Manager,US,E-commerce,25,Organic,0,0,0,2,0,0,13,Lead,False,,0.0
+236,Lead 236,lead236@example.com,Company_070,Manager,US,SaaS,100,Referral,0,1,0,4,0,0,7,Lead,False,,0.0
+237,Lead 237,lead237@example.com,Company_032,Manager,IN,Healthcare,250,Paid Search,4,0,1,0,0,0,3,SQL,False,,0.0
+238,Lead 238,lead238@example.com,Company_068,Analyst,UK,E-commerce,100,Organic,0,0,0,1,0,0,4,Lead,False,,0.0
+239,Lead 239,lead239@example.com,Company_055,Director,CA,SaaS,25,Organic,1,1,0,4,0,0,3,Lead,False,,0.0
+240,Lead 240,lead240@example.com,Company_075,Manager,US,E-commerce,50,Paid Social,1,0,0,2,0,0,3,Lead,False,,0.0
+241,Lead 241,lead241@example.com,Company_056,Manager,UK,Fintech,250,Paid Social,1,0,0,1,0,1,9,Lead,True,Pro,199.0
+242,Lead 242,lead242@example.com,Company_017,VP,UK,SaaS,100,Paid Search,2,0,0,1,0,0,5,Lead,False,,0.0
+243,Lead 243,lead243@example.com,Company_038,Analyst,CA,SaaS,10,Organic,2,1,1,3,0,0,8,MQL,False,,0.0
+244,Lead 244,lead244@example.com,Company_024,Manager,IN,SaaS,250,Paid Search,1,1,0,1,0,0,7,MQL,False,,0.0
+245,Lead 245,lead245@example.com,Company_069,Director,DE,Fintech,10,Paid Search,2,1,0,3,0,0,0,Lead,False,,0.0
+246,Lead 246,lead246@example.com,Company_098,Director,DE,Fintech,250,Events,1,0,0,3,0,1,0,MQL,False,,0.0
+247,Lead 247,lead247@example.com,Company_070,Manager,UK,E-commerce,25,Paid Social,1,0,1,2,0,0,0,Lead,False,,0.0
+248,Lead 248,lead248@example.com,Company_086,Director,AE,Healthcare,1000,Paid Search,5,0,0,2,0,1,3,MQL,False,,0.0
+249,Lead 249,lead249@example.com,Company_011,Director,AE,Healthcare,50,Organic,1,1,0,4,0,0,5,Lead,False,,0.0
+250,Lead 250,lead250@example.com,Company_016,Analyst,CA,E-commerce,50,Outbound,1,1,1,1,0,0,2,Lead,False,,0.0
+251,Lead 251,lead251@example.com,Company_097,Analyst,DE,Healthcare,25,Paid Social,1,0,0,1,0,0,7,Lead,False,,0.0
+252,Lead 252,lead252@example.com,Company_073,Manager,UK,SaaS,50,Events,0,0,1,2,0,0,2,Lead,False,,0.0
+253,Lead 253,lead253@example.com,Company_059,Analyst,IN,SaaS,500,Organic,0,1,0,1,0,0,6,Lead,False,,0.0
+254,Lead 254,lead254@example.com,Company_070,Analyst,DE,SaaS,1000,Paid Social,0,0,0,3,0,0,5,Lead,False,,0.0
+255,Lead 255,lead255@example.com,Company_080,Manager,UK,SaaS,50,Organic,2,1,0,3,0,1,11,Lead,True,Enterprise,799.0
+256,Lead 256,lead256@example.com,Company_093,Analyst,UK,E-commerce,100,Paid Social,0,0,0,4,0,1,1,Lead,False,,0.0
+257,Lead 257,lead257@example.com,Company_003,Manager,US,Edtech,250,Outbound,0,0,0,1,0,0,13,Lead,False,,0.0
+258,Lead 258,lead258@example.com,Company_020,Manager,IN,SaaS,500,Paid Search,0,1,1,1,0,0,2,MQL,False,,0.0
+259,Lead 259,lead259@example.com,Company_059,Manager,US,SaaS,100,Organic,0,1,1,1,1,0,0,Lead,False,,0.0
+260,Lead 260,lead260@example.com,Company_036,Manager,CA,E-commerce,50,Organic,1,0,0,1,0,0,4,Lead,False,,0.0
+261,Lead 261,lead261@example.com,Company_019,Director,US,Edtech,100,Paid Search,1,1,0,2,0,0,17,Lead,False,,0.0
+262,Lead 262,lead262@example.com,Company_090,Analyst,US,SaaS,250,Organic,0,0,0,0,0,0,8,Lead,False,,0.0
+263,Lead 263,lead263@example.com,Company_067,Director,DE,E-commerce,10,Organic,2,0,0,1,0,0,7,Lead,False,,0.0
+264,Lead 264,lead264@example.com,Company_019,Manager,AE,SaaS,100,Referral,0,0,0,2,0,1,8,Lead,True,Starter,49.0
+265,Lead 265,lead265@example.com,Company_020,VP,UK,SaaS,50,Paid Social,1,0,0,4,0,1,1,Lead,False,,0.0
+266,Lead 266,lead266@example.com,Company_096,Manager,IN,Edtech,250,Paid Search,0,0,0,0,0,0,6,Lead,False,,0.0
+267,Lead 267,lead267@example.com,Company_071,Founder,US,Edtech,10,Outbound,3,1,0,0,0,1,5,MQL,False,,0.0
+268,Lead 268,lead268@example.com,Company_052,Manager,IN,SaaS,100,Organic,1,0,0,1,0,1,12,Lead,True,Starter,49.0
+269,Lead 269,lead269@example.com,Company_033,Analyst,AE,Edtech,100,Outbound,2,0,1,1,0,1,4,Lead,False,,0.0
+270,Lead 270,lead270@example.com,Company_040,Director,AE,E-commerce,100,Paid Search,1,0,0,4,0,0,3,Lead,False,,0.0
+271,Lead 271,lead271@example.com,Company_039,Analyst,US,Healthcare,10,Referral,2,1,1,2,0,0,0,Lead,False,,0.0
+272,Lead 272,lead272@example.com,Company_082,Analyst,CA,E-commerce,100,Paid Social,0,1,0,2,0,0,5,Lead,False,,0.0
+273,Lead 273,lead273@example.com,Company_001,Analyst,US,E-commerce,100,Referral,1,0,0,2,1,0,6,Lead,False,,0.0
+274,Lead 274,lead274@example.com,Company_011,Manager,DE,E-commerce,100,Outbound,1,1,0,5,0,0,0,Lead,False,,0.0
+275,Lead 275,lead275@example.com,Company_092,Manager,UK,Fintech,100,Paid Search,1,0,0,3,0,0,6,Lead,False,,0.0
+276,Lead 276,lead276@example.com,Company_057,Manager,CA,SaaS,250,Outbound,2,0,0,4,0,1,5,MQL,False,,0.0
+277,Lead 277,lead277@example.com,Company_089,VP,US,SaaS,250,Paid Search,1,0,0,3,0,1,9,MQL,True,Pro,199.0
+278,Lead 278,lead278@example.com,Company_050,Analyst,IN,SaaS,50,Paid Search,0,0,1,0,0,0,9,Lead,False,,0.0
+279,Lead 279,lead279@example.com,Company_023,Analyst,CA,Fintech,250,Paid Search,1,0,1,3,1,0,5,Lead,False,,0.0
+280,Lead 280,lead280@example.com,Company_031,Analyst,CA,SaaS,100,Paid Social,1,0,1,2,0,0,0,Lead,False,,0.0
+281,Lead 281,lead281@example.com,Company_094,Analyst,US,Fintech,10,Organic,2,1,0,3,0,0,1,Lead,False,,0.0
+282,Lead 282,lead282@example.com,Company_042,Manager,CA,Edtech,10,Paid Social,0,0,1,3,0,0,12,MQL,False,,0.0
+283,Lead 283,lead283@example.com,Company_099,Director,IN,SaaS,50,Paid Social,3,0,0,1,0,1,5,MQL,False,,0.0
+284,Lead 284,lead284@example.com,Company_007,Manager,AE,Fintech,250,Referral,2,0,0,1,0,1,11,Lead,True,Starter,49.0
+285,Lead 285,lead285@example.com,Company_016,Analyst,CA,E-commerce,250,Referral,2,0,0,4,0,1,6,Lead,False,,0.0
+286,Lead 286,lead286@example.com,Company_090,Manager,AE,Healthcare,250,Paid Search,3,1,1,0,0,1,8,SQL,True,Starter,49.0
+287,Lead 287,lead287@example.com,Company_060,Analyst,IN,SaaS,100,Paid Search,2,0,0,2,0,0,8,Lead,False,,0.0
+288,Lead 288,lead288@example.com,Company_002,VP,US,Fintech,100,Paid Search,0,0,0,3,0,1,0,Lead,False,,0.0
+289,Lead 289,lead289@example.com,Company_001,Analyst,UK,Healthcare,25,Organic,0,1,0,1,0,1,6,Lead,False,,0.0
+290,Lead 290,lead290@example.com,Company_048,Manager,CA,Edtech,50,Organic,2,0,0,0,0,0,0,Lead,False,,0.0
+291,Lead 291,lead291@example.com,Company_012,Founder,UK,Fintech,100,Paid Search,1,0,1,3,0,0,3,Lead,False,,0.0
+292,Lead 292,lead292@example.com,Company_069,Manager,IN,E-commerce,10,Paid Search,1,0,1,2,0,1,7,Lead,False,,0.0
+293,Lead 293,lead293@example.com,Company_037,VP,CA,E-commerce,50,Outbound,2,0,0,1,0,1,0,Lead,False,,0.0
+294,Lead 294,lead294@example.com,Company_032,Analyst,AE,Healthcare,100,Paid Social,2,0,0,2,0,0,7,Lead,False,,0.0
+295,Lead 295,lead295@example.com,Company_009,Director,DE,E-commerce,250,Paid Search,0,1,0,1,0,0,0,MQL,False,,0.0
+296,Lead 296,lead296@example.com,Company_099,Manager,UK,SaaS,1000,Paid Social,1,0,0,0,0,0,9,Lead,False,,0.0
+297,Lead 297,lead297@example.com,Company_019,Director,CA,Edtech,1000,Organic,0,1,0,2,0,0,2,MQL,False,,0.0
+298,Lead 298,lead298@example.com,Company_048,Analyst,UK,Fintech,100,Paid Search,1,0,0,0,0,0,0,Lead,False,,0.0
+299,Lead 299,lead299@example.com,Company_080,Analyst,CA,Fintech,100,Paid Social,3,0,0,3,0,0,0,Lead,False,,0.0
+300,Lead 300,lead300@example.com,Company_003,Analyst,US,SaaS,100,Paid Social,0,1,0,2,0,0,2,Lead,False,,0.0
+301,Lead 301,lead301@example.com,Company_020,Director,AE,Fintech,250,Paid Search,2,1,0,4,0,0,0,MQL,False,,0.0
+302,Lead 302,lead302@example.com,Company_024,Director,UK,SaaS,25,Outbound,3,0,0,1,1,1,2,Lead,False,,0.0
+303,Lead 303,lead303@example.com,Company_054,Director,DE,Fintech,100,Referral,3,1,1,0,0,0,9,MQL,False,,0.0
+304,Lead 304,lead304@example.com,Company_033,Analyst,DE,SaaS,500,Paid Social,2,0,0,0,0,0,4,Lead,False,,0.0
+305,Lead 305,lead305@example.com,Company_024,VP,IN,Fintech,50,Paid Social,3,1,0,4,0,1,0,MQL,False,,0.0
+306,Lead 306,lead306@example.com,Company_075,Manager,CA,Edtech,100,Paid Social,0,1,0,0,0,0,5,Lead,False,,0.0
+307,Lead 307,lead307@example.com,Company_072,Manager,UK,SaaS,100,Organic,4,0,0,5,0,0,5,MQL,False,,0.0
+308,Lead 308,lead308@example.com,Company_036,Analyst,IN,Edtech,25,Paid Search,3,0,1,0,0,0,12,MQL,False,,0.0
+309,Lead 309,lead309@example.com,Company_038,Director,UK,E-commerce,50,Organic,0,0,0,3,1,0,8,Lead,False,,0.0
+310,Lead 310,lead310@example.com,Company_084,Analyst,CA,Healthcare,50,Paid Social,2,1,0,2,0,0,6,Lead,False,,0.0
+311,Lead 311,lead311@example.com,Company_099,Manager,DE,Fintech,10,Paid Social,0,0,0,1,0,0,8,Lead,False,,0.0
+312,Lead 312,lead312@example.com,Company_089,Director,US,E-commerce,10,Organic,1,0,0,1,0,1,4,Lead,False,,0.0
+313,Lead 313,lead313@example.com,Company_099,Analyst,DE,Fintech,500,Outbound,0,0,0,1,0,0,4,Lead,False,,0.0
+314,Lead 314,lead314@example.com,Company_025,Manager,IN,Healthcare,50,Outbound,2,0,0,2,0,0,11,Lead,False,,0.0
+315,Lead 315,lead315@example.com,Company_093,Analyst,AE,E-commerce,100,Events,0,0,0,3,0,0,0,Lead,False,,0.0
+316,Lead 316,lead316@example.com,Company_018,Analyst,US,SaaS,50,Paid Social,0,0,0,2,0,0,8,Lead,False,,0.0
+317,Lead 317,lead317@example.com,Company_082,Manager,IN,Fintech,1000,Referral,1,1,1,3,0,0,4,MQL,False,,0.0
+318,Lead 318,lead318@example.com,Company_066,Manager,CA,Healthcare,50,Organic,3,0,0,3,0,0,3,MQL,False,,0.0
+319,Lead 319,lead319@example.com,Company_054,Manager,US,Fintech,100,Referral,1,1,0,1,0,1,2,Lead,False,,0.0
+320,Lead 320,lead320@example.com,Company_035,Manager,IN,Fintech,500,Organic,2,0,0,2,0,0,5,Lead,False,,0.0
+321,Lead 321,lead321@example.com,Company_080,Manager,CA,E-commerce,500,Referral,0,1,0,2,0,0,4,MQL,False,,0.0
+322,Lead 322,lead322@example.com,Company_061,Director,DE,Healthcare,25,Paid Search,0,0,0,2,0,0,3,Lead,False,,0.0
+323,Lead 323,lead323@example.com,Company_041,Manager,AE,SaaS,250,Referral,1,0,0,4,0,1,2,MQL,False,,0.0
+324,Lead 324,lead324@example.com,Company_033,Manager,CA,E-commerce,100,Outbound,1,1,0,1,0,1,0,Lead,False,,0.0
+325,Lead 325,lead325@example.com,Company_068,Manager,UK,SaaS,100,Organic,4,1,0,0,0,0,2,MQL,False,,0.0
+326,Lead 326,lead326@example.com,Company_033,Manager,CA,SaaS,25,Paid Social,0,1,0,1,0,0,2,Lead,False,,0.0
+327,Lead 327,lead327@example.com,Company_014,Analyst,CA,SaaS,10,Outbound,1,0,1,2,0,0,5,Lead,False,,0.0
+328,Lead 328,lead328@example.com,Company_021,VP,AE,SaaS,250,Paid Social,1,0,0,0,0,0,12,Lead,False,,0.0
+329,Lead 329,lead329@example.com,Company_048,Manager,UK,Fintech,100,Referral,0,1,0,1,1,0,2,Lead,False,,0.0
+330,Lead 330,lead330@example.com,Company_020,Analyst,IN,SaaS,100,Paid Social,0,0,0,0,0,0,0,Lead,False,,0.0
+331,Lead 331,lead331@example.com,Company_008,Manager,IN,E-commerce,250,Paid Search,1,1,1,2,0,1,2,MQL,False,,0.0
+332,Lead 332,lead332@example.com,Company_007,Analyst,CA,SaaS,250,Paid Search,1,0,0,2,0,0,5,Lead,False,,0.0
+333,Lead 333,lead333@example.com,Company_067,VP,UK,SaaS,25,Organic,1,0,0,3,0,1,7,Lead,False,,0.0
+334,Lead 334,lead334@example.com,Company_017,Analyst,UK,SaaS,100,Referral,2,1,0,0,0,0,7,Lead,False,,0.0
+335,Lead 335,lead335@example.com,Company_033,Analyst,AE,SaaS,25,Paid Search,4,0,0,5,0,0,8,Lead,False,,0.0
+336,Lead 336,lead336@example.com,Company_048,Manager,DE,E-commerce,250,Paid Social,1,1,0,5,0,0,8,MQL,False,,0.0
+337,Lead 337,lead337@example.com,Company_076,Manager,IN,Fintech,250,Paid Social,0,1,0,1,0,0,3,MQL,False,,0.0
+338,Lead 338,lead338@example.com,Company_059,VP,AE,E-commerce,1000,Paid Social,2,1,0,4,0,0,13,MQL,False,,0.0
+339,Lead 339,lead339@example.com,Company_086,Analyst,US,E-commerce,10,Referral,3,1,0,2,0,0,3,MQL,False,,0.0
+340,Lead 340,lead340@example.com,Company_022,Director,IN,SaaS,10,Outbound,0,0,1,3,0,1,5,MQL,False,,0.0
+341,Lead 341,lead341@example.com,Company_030,Analyst,AE,Healthcare,50,Paid Search,1,0,0,2,0,0,10,Lead,False,,0.0
+342,Lead 342,lead342@example.com,Company_038,Director,IN,E-commerce,50,Referral,0,0,0,3,0,1,7,Lead,False,,0.0
+343,Lead 343,lead343@example.com,Company_051,Analyst,DE,E-commerce,50,Referral,1,1,0,2,0,0,0,Lead,False,,0.0
+344,Lead 344,lead344@example.com,Company_054,Analyst,US,SaaS,500,Paid Social,1,1,0,2,0,1,5,Lead,False,,0.0
+345,Lead 345,lead345@example.com,Company_008,Director,DE,SaaS,50,Outbound,1,0,0,2,0,1,8,Lead,True,Starter,49.0
+346,Lead 346,lead346@example.com,Company_027,Founder,US,SaaS,50,Organic,0,0,0,2,0,0,0,Lead,False,,0.0
+347,Lead 347,lead347@example.com,Company_027,VP,CA,SaaS,250,Organic,3,1,1,0,1,0,8,MQL,False,,0.0
+348,Lead 348,lead348@example.com,Company_098,Manager,AE,E-commerce,100,Referral,2,0,0,4,0,0,6,Lead,False,,0.0
+349,Lead 349,lead349@example.com,Company_021,VP,US,E-commerce,250,Paid Search,3,0,0,4,0,1,9,MQL,True,Starter,49.0
+350,Lead 350,lead350@example.com,Company_030,Analyst,DE,E-commerce,10,Referral,3,0,0,1,0,0,2,Lead,False,,0.0
+351,Lead 351,lead351@example.com,Company_097,Founder,IN,Fintech,100,Referral,1,0,1,3,0,1,8,Lead,True,Pro,199.0
+352,Lead 352,lead352@example.com,Company_028,Manager,US,Healthcare,10,Organic,3,1,0,0,0,0,5,MQL,False,,0.0
+353,Lead 353,lead353@example.com,Company_064,Director,AE,Fintech,10,Referral,1,1,1,2,0,0,12,MQL,False,,0.0
+354,Lead 354,lead354@example.com,Company_097,Director,US,Edtech,500,Paid Search,5,0,0,0,0,0,16,MQL,False,,0.0
+355,Lead 355,lead355@example.com,Company_069,Director,UK,SaaS,25,Paid Social,0,1,0,3,0,0,11,Lead,False,,0.0
+356,Lead 356,lead356@example.com,Company_061,Manager,IN,SaaS,100,Paid Social,2,0,0,2,0,0,6,Lead,False,,0.0
+357,Lead 357,lead357@example.com,Company_048,Manager,AE,SaaS,100,Outbound,2,0,0,1,0,0,14,Lead,False,,0.0
+358,Lead 358,lead358@example.com,Company_019,Director,AE,E-commerce,50,Organic,2,1,0,0,0,0,7,Lead,False,,0.0
+359,Lead 359,lead359@example.com,Company_004,Analyst,CA,Healthcare,500,Paid Social,1,0,0,0,0,0,1,Lead,False,,0.0
+360,Lead 360,lead360@example.com,Company_035,Founder,DE,SaaS,10,Events,0,1,0,4,0,0,4,Lead,False,,0.0
+361,Lead 361,lead361@example.com,Company_064,Director,CA,Edtech,250,Events,2,0,0,2,0,1,8,Lead,True,Starter,49.0
+362,Lead 362,lead362@example.com,Company_049,Analyst,AE,SaaS,1000,Events,2,0,1,2,0,0,8,MQL,False,,0.0
+363,Lead 363,lead363@example.com,Company_017,Director,IN,Edtech,100,Organic,1,0,0,3,1,0,0,Lead,False,,0.0
+364,Lead 364,lead364@example.com,Company_044,Manager,US,SaaS,1000,Paid Search,0,0,0,5,0,0,0,MQL,False,,0.0
+365,Lead 365,lead365@example.com,Company_092,Director,US,SaaS,10,Paid Search,3,0,0,3,0,1,3,MQL,False,,0.0
+366,Lead 366,lead366@example.com,Company_030,Director,IN,E-commerce,100,Referral,3,0,0,0,0,1,7,MQL,False,,0.0
+367,Lead 367,lead367@example.com,Company_093,Analyst,AE,SaaS,50,Paid Search,1,0,0,0,0,0,7,Lead,False,,0.0
+368,Lead 368,lead368@example.com,Company_046,Manager,US,SaaS,250,Organic,1,1,0,2,0,0,5,MQL,False,,0.0
+369,Lead 369,lead369@example.com,Company_006,VP,US,SaaS,1000,Outbound,3,1,0,2,0,1,1,MQL,False,,0.0
+370,Lead 370,lead370@example.com,Company_099,Analyst,US,Healthcare,50,Organic,0,1,1,2,0,0,11,Lead,False,,0.0
+371,Lead 371,lead371@example.com,Company_037,Manager,DE,E-commerce,250,Outbound,0,1,0,3,0,0,0,MQL,False,,0.0
+372,Lead 372,lead372@example.com,Company_024,Manager,DE,SaaS,25,Events,1,0,0,0,0,0,10,Lead,False,,0.0
+373,Lead 373,lead373@example.com,Company_093,Manager,UK,E-commerce,100,Referral,4,0,0,0,0,1,7,MQL,False,,0.0
+374,Lead 374,lead374@example.com,Company_046,Manager,CA,Fintech,100,Paid Search,2,0,1,3,0,1,10,MQL,True,Starter,49.0
+375,Lead 375,lead375@example.com,Company_053,Manager,IN,SaaS,1000,Organic,1,1,0,2,0,0,3,MQL,False,,0.0
+376,Lead 376,lead376@example.com,Company_095,Analyst,IN,E-commerce,100,Events,2,0,0,3,0,1,4,Lead,False,,0.0
+377,Lead 377,lead377@example.com,Company_099,Director,IN,SaaS,50,Referral,3,1,0,1,0,1,5,MQL,False,,0.0
+378,Lead 378,lead378@example.com,Company_060,Analyst,UK,SaaS,25,Events,1,0,0,3,0,0,3,Lead,False,,0.0
+379,Lead 379,lead379@example.com,Company_097,Analyst,DE,Fintech,25,Organic,1,0,0,3,0,0,5,Lead,False,,0.0
+380,Lead 380,lead380@example.com,Company_063,Analyst,AE,SaaS,50,Referral,4,1,0,1,0,1,11,MQL,True,Pro,199.0
+381,Lead 381,lead381@example.com,Company_085,Analyst,AE,E-commerce,50,Referral,1,1,0,3,0,1,0,Lead,False,,0.0
+382,Lead 382,lead382@example.com,Company_032,Manager,UK,Fintech,500,Events,0,1,0,4,0,1,2,MQL,False,,0.0
+383,Lead 383,lead383@example.com,Company_087,Manager,AE,SaaS,100,Referral,0,0,1,2,0,1,1,Lead,False,,0.0
+384,Lead 384,lead384@example.com,Company_033,Director,IN,E-commerce,100,Referral,1,0,0,1,0,0,4,Lead,False,,0.0
+385,Lead 385,lead385@example.com,Company_067,Analyst,CA,SaaS,25,Paid Social,0,0,0,4,0,0,4,Lead,False,,0.0
+386,Lead 386,lead386@example.com,Company_018,VP,US,Edtech,500,Organic,0,1,0,1,0,0,8,MQL,False,,0.0
+387,Lead 387,lead387@example.com,Company_025,Director,DE,E-commerce,250,Paid Social,0,0,0,1,0,0,5,Lead,False,,0.0
+388,Lead 388,lead388@example.com,Company_095,Manager,DE,Healthcare,10,Organic,4,0,0,3,0,0,6,MQL,False,,0.0
+389,Lead 389,lead389@example.com,Company_054,VP,UK,E-commerce,250,Paid Search,1,0,1,1,1,1,6,Lead,False,,0.0
+390,Lead 390,lead390@example.com,Company_058,Founder,DE,SaaS,100,Paid Search,0,1,1,4,0,0,5,MQL,False,,0.0
+391,Lead 391,lead391@example.com,Company_067,Analyst,IN,E-commerce,10,Organic,0,1,0,3,0,0,7,Lead,False,,0.0
+392,Lead 392,lead392@example.com,Company_046,Manager,AE,Edtech,100,Paid Search,0,0,0,0,0,0,4,Lead,False,,0.0
+393,Lead 393,lead393@example.com,Company_024,VP,IN,E-commerce,100,Organic,0,0,0,2,0,1,11,Lead,True,Pro,199.0
+394,Lead 394,lead394@example.com,Company_032,Director,UK,Healthcare,25,Referral,1,1,0,3,0,0,15,Lead,False,,0.0
+395,Lead 395,lead395@example.com,Company_047,Analyst,IN,Healthcare,1000,Outbound,0,1,1,2,0,0,7,MQL,False,,0.0
+396,Lead 396,lead396@example.com,Company_086,Director,AE,SaaS,500,Organic,0,0,0,1,0,0,5,Lead,False,,0.0
+397,Lead 397,lead397@example.com,Company_023,Director,CA,SaaS,250,Outbound,1,0,0,4,0,1,7,MQL,False,,0.0
+398,Lead 398,lead398@example.com,Company_066,Director,UK,E-commerce,100,Paid Social,1,0,1,1,0,0,0,Lead,False,,0.0
+399,Lead 399,lead399@example.com,Company_027,Director,CA,E-commerce,100,Paid Search,0,0,0,1,0,0,5,Lead,False,,0.0
+400,Lead 400,lead400@example.com,Company_002,Director,US,Healthcare,250,Organic,0,0,0,0,0,0,2,Lead,False,,0.0
+401,Lead 401,lead401@example.com,Company_090,Analyst,CA,Edtech,100,Paid Social,1,1,0,3,0,0,7,Lead,False,,0.0
+402,Lead 402,lead402@example.com,Company_017,Analyst,US,SaaS,10,Referral,2,0,0,0,0,1,2,Lead,False,,0.0
+403,Lead 403,lead403@example.com,Company_033,Manager,US,SaaS,100,Events,1,0,0,2,0,1,3,Lead,False,,0.0
+404,Lead 404,lead404@example.com,Company_009,VP,CA,Fintech,250,Organic,0,0,0,1,0,0,0,Lead,False,,0.0
+405,Lead 405,lead405@example.com,Company_043,Analyst,UK,SaaS,100,Organic,1,0,0,1,0,0,0,Lead,False,,0.0
+406,Lead 406,lead406@example.com,Company_048,Manager,AE,Healthcare,10,Paid Search,1,1,1,2,0,0,6,MQL,False,,0.0
+407,Lead 407,lead407@example.com,Company_039,Director,IN,E-commerce,250,Paid Search,1,1,0,4,0,0,1,MQL,False,,0.0
+408,Lead 408,lead408@example.com,Company_093,Manager,IN,Fintech,25,Organic,1,1,0,4,0,0,9,Lead,False,,0.0
+409,Lead 409,lead409@example.com,Company_042,Director,AE,SaaS,50,Paid Search,1,1,0,3,0,1,1,Lead,False,,0.0
+410,Lead 410,lead410@example.com,Company_026,VP,US,E-commerce,25,Referral,2,1,0,4,0,0,6,Lead,False,,0.0
+411,Lead 411,lead411@example.com,Company_099,Manager,US,E-commerce,50,Outbound,2,0,0,1,0,0,1,Lead,False,,0.0
+412,Lead 412,lead412@example.com,Company_050,Manager,UK,E-commerce,250,Paid Search,4,0,0,2,0,0,6,MQL,False,,0.0
+413,Lead 413,lead413@example.com,Company_025,Manager,DE,SaaS,100,Outbound,0,0,1,1,0,0,0,Lead,False,,0.0
+414,Lead 414,lead414@example.com,Company_024,Manager,CA,Fintech,25,Paid Search,2,0,0,1,0,0,3,Lead,False,,0.0
+415,Lead 415,lead415@example.com,Company_013,Manager,US,Healthcare,500,Paid Social,2,0,0,4,0,1,1,MQL,False,,0.0
+416,Lead 416,lead416@example.com,Company_060,Manager,IN,SaaS,500,Organic,2,0,1,2,0,0,8,MQL,False,,0.0
+417,Lead 417,lead417@example.com,Company_007,Manager,UK,SaaS,500,Paid Social,2,0,0,0,0,1,6,Lead,False,,0.0
+418,Lead 418,lead418@example.com,Company_057,Analyst,CA,SaaS,50,Outbound,0,1,0,3,0,0,0,Lead,False,,0.0
+419,Lead 419,lead419@example.com,Company_036,Analyst,UK,E-commerce,100,Paid Social,1,1,0,1,0,1,4,Lead,False,,0.0
+420,Lead 420,lead420@example.com,Company_045,Manager,CA,E-commerce,1000,Paid Search,2,0,0,2,0,0,1,Lead,False,,0.0
+421,Lead 421,lead421@example.com,Company_020,Manager,CA,E-commerce,250,Paid Social,1,0,0,2,0,0,8,Lead,False,,0.0
+422,Lead 422,lead422@example.com,Company_065,Analyst,AE,SaaS,10,Organic,1,0,0,0,0,0,10,Lead,False,,0.0
+423,Lead 423,lead423@example.com,Company_008,Director,US,SaaS,10,Referral,1,1,0,2,0,1,0,Lead,False,,0.0
+424,Lead 424,lead424@example.com,Company_016,Director,UK,E-commerce,100,Paid Social,1,1,0,5,0,0,8,Lead,False,,0.0
+425,Lead 425,lead425@example.com,Company_014,Analyst,UK,E-commerce,500,Paid Search,0,0,0,2,0,0,1,Lead,False,,0.0
+426,Lead 426,lead426@example.com,Company_076,VP,AE,Edtech,100,Paid Social,0,1,1,3,0,0,3,MQL,False,,0.0
+427,Lead 427,lead427@example.com,Company_087,Manager,IN,SaaS,100,Paid Social,0,0,1,0,0,1,5,Lead,False,,0.0
+428,Lead 428,lead428@example.com,Company_015,Director,IN,Fintech,25,Organic,1,0,0,2,0,0,12,Lead,False,,0.0
+429,Lead 429,lead429@example.com,Company_092,Manager,US,E-commerce,250,Events,3,0,0,1,0,0,0,MQL,False,,0.0
+430,Lead 430,lead430@example.com,Company_098,Founder,US,E-commerce,250,Organic,1,0,0,3,0,1,8,Lead,True,Starter,49.0
+431,Lead 431,lead431@example.com,Company_066,Director,DE,Fintech,50,Events,1,0,0,2,0,0,0,Lead,False,,0.0
+432,Lead 432,lead432@example.com,Company_032,Director,AE,Fintech,250,Referral,3,0,0,1,0,0,0,MQL,False,,0.0
+433,Lead 433,lead433@example.com,Company_087,Director,IN,Edtech,1000,Referral,1,0,0,2,0,0,5,Lead,False,,0.0
+434,Lead 434,lead434@example.com,Company_063,Analyst,CA,SaaS,25,Paid Social,0,0,0,1,0,0,5,Lead,False,,0.0
+435,Lead 435,lead435@example.com,Company_086,Analyst,UK,SaaS,100,Paid Social,1,1,0,2,0,0,0,Lead,False,,0.0
+436,Lead 436,lead436@example.com,Company_051,Director,US,Fintech,50,Organic,0,1,0,5,0,0,9,Lead,False,,0.0
+437,Lead 437,lead437@example.com,Company_025,Manager,UK,E-commerce,250,Referral,0,1,0,3,0,0,0,MQL,False,,0.0
+438,Lead 438,lead438@example.com,Company_058,Director,UK,SaaS,100,Paid Search,4,0,1,4,0,0,4,MQL,False,,0.0
+439,Lead 439,lead439@example.com,Company_063,Analyst,DE,SaaS,100,Paid Social,1,0,0,2,0,0,10,Lead,False,,0.0
+440,Lead 440,lead440@example.com,Company_062,Manager,IN,SaaS,250,Paid Search,0,0,0,2,0,0,13,Lead,False,,0.0
+441,Lead 441,lead441@example.com,Company_022,Manager,US,Healthcare,50,Organic,2,1,1,0,0,1,3,MQL,False,,0.0
+442,Lead 442,lead442@example.com,Company_058,Manager,UK,SaaS,500,Paid Social,0,1,0,2,0,0,0,MQL,False,,0.0
+443,Lead 443,lead443@example.com,Company_058,Manager,US,SaaS,100,Organic,0,0,0,1,0,0,10,Lead,False,,0.0
+444,Lead 444,lead444@example.com,Company_086,Manager,CA,SaaS,25,Events,0,1,0,1,0,1,8,Lead,True,Starter,49.0
+445,Lead 445,lead445@example.com,Company_049,Manager,DE,SaaS,250,Paid Search,2,0,0,2,0,1,3,Lead,False,,0.0
+446,Lead 446,lead446@example.com,Company_052,Manager,CA,SaaS,250,Organic,1,0,0,3,0,0,2,MQL,False,,0.0
+447,Lead 447,lead447@example.com,Company_042,Manager,US,E-commerce,50,Paid Social,1,0,1,1,0,0,2,Lead,False,,0.0
+448,Lead 448,lead448@example.com,Company_070,Director,US,SaaS,500,Organic,3,1,0,2,0,0,3,MQL,False,,0.0
+449,Lead 449,lead449@example.com,Company_015,Analyst,IN,Healthcare,500,Paid Search,1,1,0,1,0,0,6,Lead,False,,0.0
+450,Lead 450,lead450@example.com,Company_054,Manager,UK,SaaS,50,Events,0,1,0,2,0,1,2,Lead,False,,0.0
+451,Lead 451,lead451@example.com,Company_060,Manager,UK,E-commerce,1000,Organic,0,0,0,1,0,0,3,Lead,False,,0.0
+452,Lead 452,lead452@example.com,Company_097,Director,CA,Healthcare,25,Referral,1,0,0,1,0,0,7,Lead,False,,0.0
+453,Lead 453,lead453@example.com,Company_008,Manager,DE,Fintech,25,Organic,2,1,0,3,0,0,0,Lead,False,,0.0
+454,Lead 454,lead454@example.com,Company_053,Director,AE,E-commerce,25,Organic,1,0,0,3,0,1,3,Lead,False,,0.0
+455,Lead 455,lead455@example.com,Company_060,Founder,UK,SaaS,500,Events,0,0,0,1,0,0,0,Lead,False,,0.0
+456,Lead 456,lead456@example.com,Company_005,Analyst,IN,SaaS,250,Paid Search,1,1,0,0,0,1,5,Lead,False,,0.0
+457,Lead 457,lead457@example.com,Company_068,Analyst,CA,Fintech,25,Organic,1,0,0,3,0,0,0,Lead,False,,0.0
+458,Lead 458,lead458@example.com,Company_006,Manager,CA,Edtech,100,Paid Search,0,0,0,3,0,0,8,Lead,False,,0.0
+459,Lead 459,lead459@example.com,Company_096,Analyst,AE,Fintech,100,Paid Search,1,1,0,3,0,0,0,Lead,False,,0.0
+460,Lead 460,lead460@example.com,Company_094,Manager,IN,E-commerce,10,Referral,0,1,0,0,0,1,0,Lead,False,,0.0
+461,Lead 461,lead461@example.com,Company_047,VP,DE,Fintech,500,Paid Search,1,0,1,0,1,0,3,Lead,False,,0.0
+462,Lead 462,lead462@example.com,Company_099,Analyst,IN,E-commerce,250,Referral,1,0,1,0,0,0,11,MQL,False,,0.0
+463,Lead 463,lead463@example.com,Company_055,Analyst,DE,SaaS,100,Referral,0,0,0,4,0,0,7,Lead,False,,0.0
+464,Lead 464,lead464@example.com,Company_040,Analyst,IN,E-commerce,1000,Paid Search,2,0,1,1,0,0,0,MQL,False,,0.0
+465,Lead 465,lead465@example.com,Company_052,Director,IN,Edtech,100,Outbound,1,0,1,3,0,0,0,MQL,False,,0.0
+466,Lead 466,lead466@example.com,Company_016,Manager,US,SaaS,1000,Paid Search,1,0,0,0,0,0,3,Lead,False,,0.0
+467,Lead 467,lead467@example.com,Company_013,Analyst,CA,Fintech,250,Outbound,3,0,0,0,0,0,13,MQL,False,,0.0
+468,Lead 468,lead468@example.com,Company_030,VP,IN,SaaS,100,Organic,0,0,0,4,0,0,1,Lead,False,,0.0
+469,Lead 469,lead469@example.com,Company_019,Director,AE,E-commerce,25,Events,0,1,1,1,0,1,1,MQL,False,,0.0
+470,Lead 470,lead470@example.com,Company_017,Analyst,IN,SaaS,500,Paid Social,3,0,1,2,0,0,11,MQL,False,,0.0
+471,Lead 471,lead471@example.com,Company_063,Director,UK,E-commerce,100,Paid Search,1,0,1,4,0,0,5,MQL,False,,0.0
+472,Lead 472,lead472@example.com,Company_019,Director,CA,Fintech,25,Paid Social,3,0,0,1,0,1,9,MQL,True,Starter,49.0
+473,Lead 473,lead473@example.com,Company_092,Manager,UK,SaaS,10,Events,2,0,0,0,0,0,2,Lead,False,,0.0
+474,Lead 474,lead474@example.com,Company_058,Analyst,CA,Fintech,100,Organic,4,1,0,1,0,0,4,MQL,False,,0.0
+475,Lead 475,lead475@example.com,Company_055,Analyst,UK,Fintech,100,Organic,0,1,1,2,0,0,10,Lead,False,,0.0
+476,Lead 476,lead476@example.com,Company_090,Analyst,IN,Edtech,250,Events,1,1,0,1,0,0,4,Lead,False,,0.0
+477,Lead 477,lead477@example.com,Company_090,Director,IN,SaaS,500,Events,4,0,0,1,0,1,9,MQL,True,Starter,49.0
+478,Lead 478,lead478@example.com,Company_062,VP,US,SaaS,10,Outbound,1,0,0,1,0,0,6,Lead,False,,0.0
+479,Lead 479,lead479@example.com,Company_023,Analyst,AE,SaaS,250,Referral,1,1,0,3,0,1,0,MQL,False,,0.0
+480,Lead 480,lead480@example.com,Company_009,Analyst,UK,Edtech,25,Outbound,1,0,0,1,0,0,4,Lead,False,,0.0
+481,Lead 481,lead481@example.com,Company_012,Analyst,DE,Edtech,500,Events,1,0,1,1,0,1,8,MQL,True,Starter,49.0
+482,Lead 482,lead482@example.com,Company_001,Analyst,US,E-commerce,250,Paid Search,2,0,1,3,0,1,7,MQL,False,,0.0
+483,Lead 483,lead483@example.com,Company_058,Director,UK,Healthcare,100,Organic,0,0,0,1,0,0,4,Lead,False,,0.0
+484,Lead 484,lead484@example.com,Company_001,Analyst,UK,E-commerce,250,Referral,0,0,0,2,0,0,0,Lead,False,,0.0
+485,Lead 485,lead485@example.com,Company_034,Analyst,US,E-commerce,50,Paid Social,1,0,1,0,0,0,0,Lead,False,,0.0
+486,Lead 486,lead486@example.com,Company_096,Analyst,IN,SaaS,100,Organic,2,1,1,1,0,0,0,Lead,False,,0.0
+487,Lead 487,lead487@example.com,Company_048,Manager,UK,Fintech,250,Paid Search,0,1,1,3,0,1,2,MQL,False,,0.0
+488,Lead 488,lead488@example.com,Company_089,Manager,IN,SaaS,100,Outbound,2,0,0,1,0,1,3,Lead,False,,0.0
+489,Lead 489,lead489@example.com,Company_001,Director,US,Healthcare,50,Paid Social,4,0,0,4,0,0,0,MQL,False,,0.0
+490,Lead 490,lead490@example.com,Company_016,Analyst,IN,Fintech,100,Paid Search,0,0,0,2,0,1,9,Lead,True,Starter,49.0
+491,Lead 491,lead491@example.com,Company_061,Director,CA,Fintech,250,Paid Social,0,1,0,0,0,0,0,MQL,False,,0.0
+492,Lead 492,lead492@example.com,Company_064,Manager,DE,SaaS,50,Organic,0,1,0,4,0,0,0,Lead,False,,0.0
+493,Lead 493,lead493@example.com,Company_063,Analyst,UK,SaaS,25,Paid Search,1,0,0,2,0,0,5,Lead,False,,0.0
+494,Lead 494,lead494@example.com,Company_069,Manager,AE,SaaS,250,Paid Search,3,1,0,1,0,0,8,MQL,False,,0.0
+495,Lead 495,lead495@example.com,Company_022,VP,DE,SaaS,250,Organic,1,0,0,1,0,0,13,Lead,False,,0.0
+496,Lead 496,lead496@example.com,Company_093,VP,IN,SaaS,25,Referral,0,0,1,2,0,0,7,Lead,False,,0.0
+497,Lead 497,lead497@example.com,Company_067,Manager,UK,Edtech,50,Paid Search,0,0,0,1,0,1,11,Lead,True,Starter,49.0
+498,Lead 498,lead498@example.com,Company_076,Manager,IN,E-commerce,25,Referral,0,0,0,2,0,1,0,Lead,False,,0.0
+499,Lead 499,lead499@example.com,Company_026,VP,CA,SaaS,50,Referral,1,0,0,2,0,0,13,Lead,False,,0.0
+500,Lead 500,lead500@example.com,Company_016,Manager,US,SaaS,100,Organic,1,1,0,1,0,0,0,Lead,False,,0.0
